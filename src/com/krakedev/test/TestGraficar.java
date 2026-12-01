@@ -6,6 +6,7 @@ import com.krakedev.figuras.Cuadrado;
 import com.krakedev.figuras.Rectangulo;
 import com.krakedev.figuras.Triangulo;
 import com.krakedev.figuras.TrianguloRectangulo;
+import com.krakedev.figuras.Hexagono;
 
 public class TestGraficar {
 
@@ -33,10 +34,15 @@ public class TestGraficar {
                         3, 4
                 );
 
+        Hexagono hexagono = new Hexagono(
+                "Hexagono", "Morado", 5
+        );
+
         graficador.graficar(cuadrado);
         graficador.graficar(rectangulo);
         graficador.graficar(triangulo);
         graficador.graficar(trianguloRectangulo);
+        graficador.graficar(hexagono);
 
     }
 
