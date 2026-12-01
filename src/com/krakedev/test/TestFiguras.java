@@ -9,22 +9,23 @@ public class TestFiguras {
 
     public static void main(String[] args) {
 
-        Figura figura = new Figura("Figura", "Negro");
-
-        Cuadrado cuadrado = new Cuadrado(
+        Figura figura = new Cuadrado(
                 "Cuadrado", "Rojo", 5
         );
 
-        Triangulo triangulo = new Triangulo(
-                "Triangulo", "Azul"
+        Figura triangulo = new Triangulo(
+                "Triangulo", "Azul",
+                6, 4, 5, 5, 6
         );
 
         System.out.println(figura);
-        System.out.println(cuadrado);
         System.out.println(triangulo);
 
-        System.out.println("Perimetro cuadrado: "
-                + cuadrado.calcularPerimetro());
+        System.out.println("Perimetro figura: "
+                + figura.calcularPerimetro());
+
+        System.out.println("Area figura: "
+                + figura.calcularArea());
 
     }
 
